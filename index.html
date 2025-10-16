@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Basketball Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <h1 class="logo">Hoop Dreams</h1>
+            <button class="nav-toggle" aria-label="Open navigation">☰</button>
+            <nav class="site-nav">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container hero-inner">
+                <div class="hero-text">
+                    <h2>Showcasing my passion for basketball</h2>
+                    <p class="lead">I'm a dedicated ball player who loves to create plays, shoot from range, and lead the team.</p>
+                    <p class="cta-row">
+                        <a class="btn" href="#gallery">See Highlights</a>
+                        <a class="btn ghost" href="#contact">Work With Me</a>
+                    </p>
+                </div>
+                <div class="hero-art">
+                    <!-- simple basketball SVG -->
+                    <svg viewBox="0 0 200 200" class="basketball" aria-hidden="true">
+                        <circle cx="100" cy="100" r="90" fill="#f36f21" stroke="#b54e17" stroke-width="6" />
+                        <path d="M20 100a80 80 0 0 0 160 0" fill="none" stroke="#b54e17" stroke-width="6" />
+                        <path d="M100 20a80 80 0 0 0 0 160" fill="none" stroke="#b54e17" stroke-width="6" />
+                        <path d="M40 40l120 120" stroke="#b54e17" stroke-width="6" />
+                        <path d="M160 40L40 160" stroke="#b54e17" stroke-width="6" />
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about container">
+            <h3>About Me</h3>
+            <div class="about-grid">
+                <div>
+                    <p>Hi — I'm [Your Name], a basketball player who focuses on ball-handling, shooting, and teamwork. I train regularly, watch game footage, and love coaching younger players.</p>
+                    <ul>
+                        <li>Position: Guard / Wing</li>
+                        <li>Experience: 6+ years playing in school and local leagues</li>
+                        <li>Favorite move: Step-back 3 and the euro-step</li>
+                    </ul>
+                </div>
+                <div class="quote">
+                    <blockquote>"Hard work beats talent when talent doesn't work hard."</blockquote>
+                    <p class="muted">— Favorite motto</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills">
+            <div class="container">
+                <h3>Skills</h3>
+                <div class="skills-grid">
+                    <div class="skill">
+                        <h4>Dribbling</h4>
+                        <div class="bar" data-value="90"><div class="fill"></div></div>
+                    </div>
+                    <div class="skill">
+                        <h4>Shooting</h4>
+                        <div class="bar" data-value="85"><div class="fill"></div></div>
+                    </div>
+                    <div class="skill">
+                        <h4>Defense</h4>
+                        <div class="bar" data-value="75"><div class="fill"></div></div>
+                    </div>
+                    <div class="skill">
+                        <h4>Teamwork</h4>
+                        <div class="bar" data-value="95"><div class="fill"></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery container">
+            <h3>Highlights</h3>
+            <p class="muted">Click an image to enlarge</p>
+            <div class="gallery-grid">
+                <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=1" alt="Game shot 1" data-full="https://images.unsplash.com/photo-1517649763962-0c623066013b?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=1">
+                <img src="https://images.unsplash.com/photo-1517971071642-34a2b68bb3a6?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=1" alt="Game shot 2" data-full="https://images.unsplash.com/photo-1517971071642-34a2b68bb3a6?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=1">
+                <img src="https://images.unsplash.com/photo-1508606572321-901ea443707f?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=1" alt="Practice" data-full="https://images.unsplash.com/photo-1508606572321-901ea443707f?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=1">
+                <img src="https://images.unsplash.com/photo-1509099836639-18ba0b64e1d4?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=1" alt="Team huddle" data-full="https://images.unsplash.com/photo-1509099836639-18ba0b64e1d4?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=1">
+            </div>
+        </section>
+
+        <section id="contact" class="contact container">
+            <h3>Contact</h3>
+            <p>Interested in training, collabs, or a match? Send a message.</p>
+            <form id="contactForm" class="contact-form" novalidate>
+                <label>Full name<div><input type="text" name="name" required></div></label>
+                <label>Email<div><input type="email" name="email" required></div></label>
+                <label>Message<div><textarea name="message" rows="4" required></textarea></div></label>
+                <div class="form-row"><button class="btn" type="submit">Send</button></div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© <span id="year"></span> Hoop Dreams — Built with love for basketball</p>
+        </div>
+    </footer>
+
+    <!-- lightbox modal -->
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+        <button class="lightbox-close" aria-label="Close">✕</button>
+        <img alt="" />
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
